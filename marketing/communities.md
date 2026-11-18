@@ -64,7 +64,7 @@ Use this verbatim or close. Pin in `#showcase`.
 > – StoreKit 2 for the tip jar
 > – Parra (open-source SDK we maintain — handles auth, feedback, roadmap, changelog)
 >
-> Open source: github.com/Parra-Inc/rejected-ios
+> Open source: github.com/Parra-Inc/rejected
 > App Store: [link]
 >
 > Why I made it: I needed it. After 11 App Review rejections and 47 investor no's, I needed somewhere to put them where they felt like accomplishments instead of failures.
@@ -109,7 +109,7 @@ Single highest-leverage one-shot in the whole plan. Front page = 5K+ installs in
 >
 > A year later I cleaned up the list, turned it into an iOS app, and open-sourced it. It's called Rejected. Free, no sign-in, no subscription. You log a category, title, and note. You get stats and a share screen.
 >
-> Source: github.com/Parra-Inc/rejected-ios
+> Source: github.com/Parra-Inc/rejected
 > App Store: [link]
 >
 > Built with SwiftUI, SwiftData, StoreKit 2, and Parra (open-source iOS SDK).

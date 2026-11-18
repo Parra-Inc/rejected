@@ -74,7 +74,7 @@ Already drafted in plan.md §4.5 and communities.md §4. Reproduced for convenie
 >
 > A year later I cleaned up the list, turned it into an iOS app, and open-sourced it. It's called Rejected. Free, no sign-in, no subscription. You log a category, title, and note. You get stats and a share screen.
 >
-> Source: github.com/Parra-Inc/rejected-ios
+> Source: github.com/Parra-Inc/rejected
 > App Store: [link]
 >
 > Built with SwiftUI, SwiftData, StoreKit 2, and Parra (open-source iOS SDK).
@@ -156,7 +156,7 @@ PH is the second-biggest single-day reach surface. Tuesday-Thursday launches out
 >
 > Drop your wildest rejection of 2026 in the comments and I'll add the funniest one to the demo data.
 >
-> Open source: github.com/Parra-Inc/rejected-ios
+> Open source: github.com/Parra-Inc/rejected
 > Hello: rejected.app
 
 ### During-launch playbook

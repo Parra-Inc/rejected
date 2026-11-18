@@ -11,7 +11,7 @@
 
 - Display: `Rejected`
 - Bundle ID: `com.parra.rejectiontrackerios` (legacy — rename to `com.parra.rejected` if/when we can without breaking installs)
-- Repo: `github.com/Parra-Inc/rejected-ios`
+- Repo: `github.com/Parra-Inc/rejected`
 - Domain: `rejected.app` preferred. Fallbacks: `getrejected.app`, `rejectedapp.com`, `logtheno.com`
 
 ### Tagline

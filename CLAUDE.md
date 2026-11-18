@@ -6,7 +6,7 @@ Free iOS app for tracking rejections (App Store, YC, jobs, investors, lit mags, 
 - Swift 6 / SwiftUI / SwiftData
 - Parra SDK (auth, feedback, roadmap, changelog)
 - StoreKit 2 (consumable tip jar — `v1.tip.1` / `v1.tip.3` / `v1.tip.10`)
-- Open source — `github.com/Parra-Inc/rejected-ios`
+- Open source — `github.com/Parra-Inc/rejected`
 
 ## Project Structure
 ```

@@ -11,7 +11,7 @@ A pocket trophy case for the no's. Built for indie hackers, job seekers, founder
 - **Product:** Rejected — iOS app to log rejections (App Store, YC, jobs, investors, dates, lit mags, life). Add a category, title, and note. Get stats (total rejections, last rejection, top categories) and a share screen with copy that turns the frown upside down.
 - **Stack:** Swift 6 / SwiftUI / SwiftData / Parra SDK / StoreKit 2 (consumable tips).
 - **Pricing:** Free with a tip jar ($0.99 ☕️ / $2.99 🍕 / $9.99 🎉). No subscription. No paywall. No login required (Parra optional auth).
-- **Repo:** github.com/Parra-Inc/rejected-ios (open-source SwiftUI/Parra reference app).
+- **Repo:** github.com/Parra-Inc/rejected (open-source SwiftUI/Parra reference app).
 - **Bundle:** `com.parra.rejectiontrackerios` (rename pending — see "Naming").
 
 ### Why this app, why now
@@ -276,7 +276,7 @@ Hacker News is unpredictable but the right post can deliver 5K+ installs in 24 h
 >
 > A year later I cleaned up the list, turned it into an iOS app, and open-sourced it. It's called Rejected. Free, no sign-in, no subscription. You log a category, title, and note. You get stats and a share screen.
 >
-> Source: github.com/Parra-Inc/rejected-ios
+> Source: github.com/Parra-Inc/rejected
 > App Store: [link]
 >
 > Built with SwiftUI, SwiftData, StoreKit 2, and Parra (open-source iOS SDK).
@@ -504,7 +504,7 @@ Use the version in §4.5 verbatim. Post Tuesday 8:00 AM PT.
 > – StoreKit 2 for the tip jar
 > – Parra (open-source SDK we maintain — handles auth, feedback, roadmap, changelog)
 >
-> Open source: github.com/Parra-Inc/rejected-ios
+> Open source: github.com/Parra-Inc/rejected
 > App Store: [link]
 >
 > Why I made it: I needed it. After 11 App Review rejections and 47 investor no's, I needed somewhere to put them where they felt like accomplishments instead of failures.
