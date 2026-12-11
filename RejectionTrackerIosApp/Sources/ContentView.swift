@@ -41,6 +41,9 @@ struct ContentView: View {
                 }
             }
         }
+        // iPad: top tab bar that can become a sidebar. iPhone keeps the
+        // bottom tab bar.
+        .tabViewStyle(.sidebarAdaptable)
         .modifier(TabBarMinimizeOnScrollIfAvailable())
         // Link RevenueHog's anonymous id to the Parra account on login, and
         // forget it on logout so the next user starts fresh.

@@ -16,7 +16,9 @@ class AppDelegate: ParraAppDelegate<ParraSceneDelegate> {
         _ application: UIApplication,
         supportedInterfaceOrientationsFor window: UIWindow?
     ) -> UIInterfaceOrientationMask {
-        return .portrait
+        // iPhone stays portrait-only. iPad supports every orientation and
+        // resizable windows.
+        return UIDevice.current.userInterfaceIdiom == .pad ? .all : .portrait
     }
 }
 
@@ -94,6 +96,9 @@ struct RejectionTrackerIosApp: App {
                 ParraOptionalAuthWindow {
                     ContentView()
                 }
+            }
+            .commands {
+                RejectionCommands()
             }
         }
         .modelContainer(for: [Rejection.self, Category.self]) { result in

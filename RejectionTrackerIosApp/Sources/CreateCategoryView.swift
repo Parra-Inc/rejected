@@ -27,7 +27,7 @@ struct CreateCategoryView: View {
     let onClose: () -> Void
 
     var body: some View {
-        NavigationView {
+        NavigationStack {
             ZStack {
                 VStack {
                     FormControl {
@@ -91,7 +91,7 @@ struct CreateCategoryView: View {
                 }
             }
             .sheet(isPresented: $showingEmojiPicker) {
-                NavigationView {
+                NavigationStack {
                     EmojiPickerView(
                         selectedEmoji: .init(get: {
                             guard case .emoji(let emoji) = icon else {
