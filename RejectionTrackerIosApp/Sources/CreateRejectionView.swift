@@ -24,7 +24,7 @@ struct CreateRejectionView: View {
     let onClose: () -> Void
 
     var body: some View {
-        NavigationView {
+        NavigationStack {
             ZStack {
                 ScrollView {
                     VStack {

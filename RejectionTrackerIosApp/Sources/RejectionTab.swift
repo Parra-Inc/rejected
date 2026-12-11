@@ -46,7 +46,7 @@ struct RejectionsTab: View {
     @AccessibilityFocusState private var isAddButtonFocused: Bool
 
     var body: some View {
-        NavigationView {
+        NavigationStack {
             ZStack {
                 if rejections.isEmpty {
                     VStack {
@@ -125,6 +125,9 @@ struct RejectionsTab: View {
                             }
 
                         }
+                        // Readable column on iPad; no effect at iPhone widths.
+                        .frame(maxWidth: 700)
+                        .frame(maxWidth: .infinity)
                         .safeAreaPadding()
                     }
                     .safeAreaInset(edge: .bottom, spacing: 0) {
@@ -146,6 +149,9 @@ struct RejectionsTab: View {
                 }
             }
             .navigationTitle("Rejections")
+            .focusedSceneValue(\.newRejectionAction) {
+                showingAddRejection = true
+            }
             .sheet(isPresented: $showingAddRejection, onDismiss: {
                 if newRejection == nil { isAddButtonFocused = true }
             }) {

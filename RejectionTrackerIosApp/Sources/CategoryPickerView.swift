@@ -52,7 +52,7 @@ struct CategoryPickerView: View {
     @Query(sort: \Category.createdAt) var categories: [Category]
 
     var body: some View {
-        NavigationView {
+        NavigationStack {
             ZStack {
                 ScrollView {
 
